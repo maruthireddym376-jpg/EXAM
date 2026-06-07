@@ -1,0 +1,8 @@
+{
+  "name": "Remix: EXAM preparation",
+  "description": "An advanced AI-powered Exam Preparation, Study Assistant, Notes Generator, and Interactive Doubt Solver",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
